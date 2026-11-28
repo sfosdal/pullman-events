@@ -281,6 +281,19 @@
      "YouTube"
     ]
    }
+  },
+  {
+   "venue": "Beasley Coliseum",
+   "title": "Washington State Cougars Basketball vs Idaho Vandals",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://wsucougars.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
   }
  ]
 }

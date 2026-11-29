@@ -294,6 +294,19 @@
      "YouTube"
     ]
    }
+  },
+  {
+   "venue": "Martin Stadium",
+   "title": "Washington State  Cougars Football vs. Oregon State Beavers Football",
+   "date": "2026-11-28",
+   "time": "15:30:00",
+   "url": "https://wsucougars.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CW"
+    ]
+   }
   }
  ]
 }

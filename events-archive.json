@@ -341,6 +341,19 @@
    "time": "19:00:00",
    "url": "https://crcasino.com/events/",
    "type": "concert"
+  },
+  {
+   "venue": "ICCU Arena",
+   "title": "Idaho Vandals Basketball vs Northwest Indian RedHawks",
+   "date": "2026-12-18",
+   "time": "18:00:00",
+   "url": "https://govandals.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   }
   }
  ]
 }
